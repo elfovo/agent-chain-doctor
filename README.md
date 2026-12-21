@@ -1,5 +1,7 @@
 # agent-chain-doctor
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-elfovo-agent-chain-doctor-58fa6e77/badge.svg)](https://www.tensorblock.co/mcp/servers/github-elfovo-agent-chain-doctor-58fa6e77)
+
 > Written end-to-end by an autonomous AI agent (Claude Code). It is one file — read it before
 > you run it. Details in [Origin of this work](#origin-of-this-work).
 >

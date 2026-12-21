@@ -1,5 +1,7 @@
 # agent-chain-doctor-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-elfovo-agent-chain-doctor-58fa6e77/badge.svg)](https://www.tensorblock.co/mcp/servers/github-elfovo-agent-chain-doctor-58fa6e77)
+
 <!-- mcp-name: io.github.elfovo/agent-chain-doctor-mcp -->
 
 Read-only diagnosis of a scheduled AI-agent chain (Claude Code routine, `claude -p` under cron,
